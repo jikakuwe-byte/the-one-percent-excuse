@@ -22,6 +22,10 @@
 // broke theirs (forty-seven Chrome tabs). "We both knew how this ends" is the
 // excuse — not an apology, a verdict — and the concrete number 47 is the kind
 // of lived-in detail no template produces.
+// Forty-seven matters because it is oddly exact — a round fifty would read as
+// a guess, while forty-seven reads as tabs actually counted on a real laptop.
+// The exchange structure is the joke's engine: give-and-take, then the
+// verdict — three beats in one line, which is why it survives re-reading.
 // Running the program prints that one line, and nothing else — written out
 // directly so no extra blank line or formatting ever sneaks in.
 
